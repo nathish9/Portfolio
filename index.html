@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nathish M -  Data Analyst Portfolio. SQL, Python, Power BI specialist.">
+    <title>Nathish Mo - Data Analyst Portfolio</title>
+    
+    <!-- 
+        PORTFOLIO README:
+        =================
+        To customize this portfolio:
+        
+        1. THEME COLORS: Edit CSS variables in style.css (:root and .dark sections)
+           - Primary accent: --accent (default: indigo #6366f1)
+           - Secondary accent: --accent-secondary (optional red)
+        
+        2. PROJECT LINKS: Add data-url attribute to project cards
+           Example: <article class="project-card" data-url="https://github.com/your/repo">
+           Cards without data-url remain static and non-clickable.
+        
+        3. CONTENT: Search for "EDIT:" comments throughout the file to find editable sections
+           - Name: Line ~22 (logo), ~70 (hero), ~545 (footer)
+           - Email: Line ~410
+           - LinkedIn: Line ~420
+           - GitHub: Line ~430
+           - Resume link: Line ~95
+           - Project data-url: Lines ~300, 330, 360, 390
+           - Skill bullets: Lines ~180-320
+           - About bullets: Lines ~370-380
+    -->
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-[#070708] text-[#e6e6e6] antialiased">
+    
+    <!-- Sticky Header with Glass Effect -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#0f1112]/90 backdrop-blur-md shadow-sm transition-all duration-300" id="header">
+        <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between" aria-label="Main navigation">
+            <!-- Logo - EDIT: Change "NM" to your initials -->
+            <a href="#home" class="text-2xl font-bold text-red-500 hover:text-red-400 transition-colors" aria-label="Home">NM</a>
+            
+            <!-- Desktop Navigation -->
+            <ul class="hidden md:flex space-x-8 items-center" role="list">
+                <li><a href="#home" class="nav-link text-gray-300 hover:text-red-500 transition-colors" aria-label="Navigate to Home section">Home</a></li>
+                <li><a href="#projects" class="nav-link text-gray-300 hover:text-red-500 transition-colors" aria-label="Navigate to Projects section">Projects</a></li>
+                <li><a href="#skills" class="nav-link text-gray-300 hover:text-red-500 transition-colors" aria-label="Navigate to Skills section">Skills</a></li>
+                <li><a href="#about" class="nav-link text-gray-300 hover:text-red-500 transition-colors" aria-label="Navigate to About section">About</a></li>
+                <li><a href="#contact" class="nav-link text-gray-300 hover:text-red-500 transition-colors" aria-label="Navigate to Contact section">Contact</a></li>
+                <li>
+                    <a href="assets/Nathish Rs.pdf" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-gradient-to-r from-red-600 to-red-700 text-white rounded-lg font-semibold hover:from-red-500 hover:to-red-600 transition-all shadow-md hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-red-500" aria-label="Download Resume">
+                        Download Resume
+                    </a>
+                </li>
+            </ul>
+            
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-btn" class="text-gray-300 hover:text-red-500 transition-colors focus:outline-none focus:ring-2 focus:ring-red-500" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <i class="fas fa-bars text-xl" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0f1112] border-t border-gray-800 shadow-lg transition-all duration-300">
+            <ul class="px-6 py-4 space-y-4" role="list">
+                <li><a href="#home" class="block text-gray-300 hover:text-red-500 transition-colors">Home</a></li>
+                <li><a href="#projects" class="block text-gray-300 hover:text-red-500 transition-colors">Projects</a></li>
+                <li><a href="#skills" class="block text-gray-300 hover:text-red-500 transition-colors">Skills</a></li>
+                <li><a href="#about" class="block text-gray-300 hover:text-red-500 transition-colors">About</a></li>
+                <li><a href="#contact" class="block text-gray-300 hover:text-red-500 transition-colors">Contact</a></li>
+                <li>
+                    <a href="assets/Nathish Rs.pdf" target="_blank" rel="noopener noreferrer" class="block px-4 py-2 bg-gradient-to-r from-red-600 to-red-700 text-white rounded-lg font-semibold hover:from-red-500 hover:to-red-600 transition-all text-center" aria-label="Download Resume">
+                        Download Resume
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section with Premium Animations -->
+    <section id="home" class="flex items-center reveal hero-section bg-[#070708]">
+        <div class="max-w-5xl mx-auto w-full">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <!-- Left: Text Content -->
+                <div class="flex-1 text-center md:text-left reveal-child order-2 md:order-1">
+                    <h1 class="hero-title font-bold text-[#e6e6e6] mb-4 leading-tight reveal-child">
+                        Hi, I'm Nathish-I Turn Data into  <span class="hero-accent">Clear Decisions.</span>
+                    </h1>
+                    <p class="hero-subtitle text-gray-400 mb-6 reveal-child">
+                        Data Analyst | SQL · Python · Power BI — I build dashboards,deliver insights teams can act on.
+                    </p>
+                    
+                    <!-- At a Glance Badges -->
+                    <div class="flex flex-wrap gap-3 justify-center md:justify-start mb-8 reveal-child">
+            
+                        <span class="px-4 py-2 bg-[#0f1112] text-red-400 border border-red-500/50 rounded-full text-sm font-medium">
+                            Open to work
+                        </span>
+                        <a href="https://www.linkedin.com/in/nathish-m" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-[#0f1112] text-gray-300 border border-red-500/30 rounded-full text-sm font-medium flex items-center gap-2 hover:text-red-400 transition-colors" aria-label="Visit LinkedIn profile">
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                            LinkedIn
+                        </a>
+                        <a href="https://github.com/nathish9" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-[#0f1112] text-gray-300 border border-red-500/30 rounded-full text-sm font-medium flex items-center gap-2 hover:text-red-400 transition-colors" aria-label="Visit GitHub profile">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                            GitHub
+                        </a>
+                    </div>
+                    
+                    <!-- CTA Button -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start reveal-child">
+                        <a href="#projects" class="btn-primary px-8 py-4 bg-gradient-to-r from-red-600 to-red-700 text-white rounded-xl font-semibold hover:from-red-500 hover:to-red-600 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2 focus:ring-offset-[#070708]">
+                            View Projects
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Right: Avatar Image with Float Animation -->
+                <div class="flex-1 flex justify-center md:justify-end reveal-child order-1 md:order-2 mb-6 md:mb-0">
+                    <div
+                      class="w-48 h-48 sm:w-56 md:w-[320px] sm:h-56 md:h-[320px] md:-mt-16 rounded-full shadow-2xl overflow-hidden avatar-float print-hidden border-[3px] border-[#d4a574] avatar-bg"
+                      style="background-image: url('assets/nathish-600.jpg?v=2'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                    </div>
+                </div>
+  
+                  
+                  
+             </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 px-6 bg-[#070708] reveal">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-4 reveal-child text-[#e6e6e6]">Technical Skills</h2>
+            <p class="text-xl text-gray-400 text-center mb-12 reveal-child">Tools and technologies I work with</p>
+            
+            <!-- Skills Grid: SQL | Python, Power BI | Excel, Pandas | NumPy, Jupyter Notebook | MySQL, Git | GitHub -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 skills-grid">
+                <!-- SQL -->
+                <div class="skill-card bg-[#0f1112] rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 reveal-child border border-transparent hover:border-red-500/30" aria-label="SQL" title="SQL">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 rounded-lg bg-gray-800 flex items-center justify-center border border-gray-700 shadow-inner">
+                            <img src="assets/sql.svg" alt="SQL logo" class="w-12 h-12 max-w-full" loading="lazy">
+                        </div>
+                        <h3 class="text-xl font-bold text-[#e6e6e6]">SQL</h3>
+                    </div>
+                </div>
+                
+                <!-- Python -->
+                <div class="skill-card bg-[#0f1112] rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 reveal-child border border-transparent hover:border-red-500/30" aria-label="Python" title="Python">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 rounded-lg bg-gray-800 flex items-center justify-center border border-gray-700 shadow-inner">
+                            <img src="assets/Python-logo.png" alt="Python logo" class="w-12 h-12 max-w-full" loading="lazy">
+                        </div>
+                        <h3 class="text-xl font-bold text-[#e6e6e6]">Python</h3>
+                    </div>
+                </div>
+                
+                <!-- Power BI -->
+                <div class="skill-card bg-[#0f1112] rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 reveal-child border border-transparent hover:border-red-500/30" aria-label="Power BI" title="Power BI">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 rounded-lg bg-gray-800 flex items-center justify-center border border-gray-700 shadow-inner">
+                            <img src="assets/powerbi.svg" alt="Power BI logo" class="w-12 h-12 max-w-full" loading="lazy">
+                        </div>
+                        <h3 class="text-xl font-bold text-[#e6e6e6]">Power BI</h3>
+                    </div>
+                </div>
+                
+                <!-- Microsoft Excel -->
+                <div class="skill-card bg-[#0f1112] rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 reveal-child border border-transparent hover:border-red-500/30" aria-label="Microsoft Excel" title="Microsoft Excel">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 rounded-lg bg-gray-800 flex items-center justify-center border border-gray-700 shadow-inner">
+                            <img src="assets/Excel-logo.png" alt="Microsoft Excel logo" class="w-12 h-12 max-w-full" loading="lazy">
+                        </div>
+                        <h3 class="text-xl font-bold text-[#e6e6e6]">Microsoft Excel</h3>
+                    </div>
+                </div>
+                
+                <!-- Pandas -->
+                <div class="skill-card bg-[#0f1112] rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 reveal-child border border-transparent hover:border-red-500/30" aria-label="Pandas" title="Pandas">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 rounded-lg bg-gray-800 flex items-center justify-center border border-gray-700 shadow-inner">
+                            <img src="assets/pandas-icon-logo.png" alt="Pandas library logo" class="w-12 h-12 max-w-full" loading="lazy">
+                        </div>
+                        <h3 class="text-xl font-bold text-[#e6e6e6]">Pandas</h3>
+                    </div>
+                </div>
+                
+                <!-- NumPy -->
+                <div class="skill-card bg-[#0f1112] rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 reveal-child border border-transparent hover:border-red-500/30" aria-label="NumPy" title="NumPy">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 rounded-lg bg-gray-800 flex items-center justify-center border border-gray-700 shadow-inner">
+                            <img src="assets/numpy-logo.png" alt="NumPy logo" class="w-12 h-12 max-w-full" loading="lazy">
+                        </div>
+                        <h3 class="text-xl font-bold text-[#e6e6e6]">NumPy</h3>
+                    </div>
+                </div>
+                
+                <!-- Jupyter Notebook -->
+                <div class="skill-card bg-[#0f1112] rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 reveal-child border border-transparent hover:border-red-500/30" aria-label="Jupyter Notebook" title="Jupyter Notebook">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 rounded-lg bg-gray-800 flex items-center justify-center border border-gray-700 shadow-inner">
+                            <img src="assets/Jupyter_logo.png" alt="Jupyter Notebook logo" class="w-12 h-12 max-w-full" loading="lazy">
+                        </div>
+                        <h3 class="text-xl font-bold text-[#e6e6e6]">Jupyter Notebook</h3>
+                    </div>
+                </div>
+                
+                <!-- MySQL -->
+                <div class="skill-card bg-[#0f1112] rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 reveal-child border border-transparent hover:border-red-500/30" aria-label="MySQL" title="MySQL">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 rounded-lg bg-gray-800 flex items-center justify-center border border-gray-700 shadow-inner">
+                            <img src="assets/Mysql-logo.png" alt="SQL logo" class="w-12 h-12 max-w-full" loading="lazy">
+                        </div>
+                        <h3 class="text-xl font-bold text-[#e6e6e6]">MySQL</h3>
+                    </div>
+                </div>
+                
+                <!-- Git -->
+                <div class="skill-card bg-[#0f1112] rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 reveal-child border border-transparent hover:border-red-500/30" aria-label="Git" title="Git">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 rounded-lg bg-gray-800 flex items-center justify-center border border-gray-700 shadow-inner">
+                            <img src="assets/git-logo.png" alt="Git logo" class="w-12 h-12 max-w-full" loading="lazy">
+                        </div>
+                        <h3 class="text-xl font-bold text-[#e6e6e6]">Git</h3>
+                    </div>
+                </div>
+                
+                <!-- GitHub -->
+                <div class="skill-card bg-[#0f1112] rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 reveal-child border border-transparent hover:border-red-500/30" aria-label="GitHub" title="GitHub">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 rounded-lg bg-gray-800 flex items-center justify-center border border-gray-700 shadow-inner">
+                            <img src="assets/GitHub-logo.png" alt="GitHub logo" class="w-12 h-12 max-w-full" loading="lazy">
+                        </div>
+                        <h3 class="text-xl font-bold text-[#e6e6e6]">GitHub</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section py-12 px-5 md:py-24 md:px-6 bg-[#070708] reveal">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="section-title text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-12 reveal-child text-[#e6e6e6]">🎓 My Education</h2>
+            
+            <div class="edu-grid reveal-child">
+    
+                <!-- Bachelor -->
+                <article class="edu-card">
+                    <h3>BTech (Information Technology)</h3>
+                    <p class="edu-institution">Bannari Amman Institute of Technology</p>
+                    <p class="edu-year">2021 - 2025</p>
+                    <p class="edu-desc">
+                        CGPA: 7.78
+                    </p>
+                    
+                </article>
+    
+                <!-- 12th -->
+                <article class="edu-card">
+                    <h3>12th (HSC)</h3>
+                    <p class="edu-institution">Velalar Vidyalayaa CBSE School</p>
+                    <p class="edu-year">2020 - 2021</p>
+                    <p class="edu-desc">
+                        Percentage: 83.8%
+                    </p>
+                </article>
+    
+                <!-- 10th -->
+                <article class="edu-card">
+                    <h3>10th (SSC)</h3>
+                    <p class="edu-institution">Velalar Vidyalayaa CBSE School</p>
+                    <p class="edu-year">2018 - 2019</p>
+                    <p class="edu-desc">
+                        Percentage: 83.8%
+                    </p>
+                </article>
+    
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 px-6 bg-[#070708] reveal">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-4 reveal-child text-[#e6e6e6]">My Projects</h2>
+            <p class="text-xl text-gray-400 text-center mb-12 reveal-child">Data-driven solutions that make a difference</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 projects-grid">
+                <!-- Project 1 - EDIT: Add data-url="https://your.link" to make card clickable -->
+                <article class="project-card bg-[#0f1112] rounded-xl p-6 shadow-lg reveal-child transition-all duration-300 border border-transparent hover:border-red-500/30"
+                data-url="https://github.com/nathish9/Customer-Behavior-Analysis">
+                    <div class="flex items-start justify-between mb-2">
+                        <h3 class="text-2xl font-bold text-[#e6e6e6]">Customer Behavior Analysis</h3>
+                        <span class="px-2 py-1 bg-red-600/20 text-red-400 border border-red-500/30 rounded text-xs font-medium">2025</span>
+                    </div>
+                    <div class="w-full h-48 bg-gradient-to-br from-red-900/20 to-red-800/10 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="assets/project-1.svg" alt="Sales Performance Dashboard" class="w-full h-full object-cover">
+                    </div>
+            
+                    <p class="text-sm font-semibold text-red-500 mb-4">Analyzed customer purchasing behavior by performing data cleaning and exploratory data analysis
+                        (EDA) in Python to identify trends and patterns. Utilized PostgreSQL to store structured data
+                        and write SQL queries for customer segmentation, loyalty identification, and behavioral insights.
+                        Designed an interactive Power BI</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-800 text-gray-300 border border-gray-700 rounded-full text-sm">Python</span>
+                        <span class="px-3 py-1 bg-gray-800 text-gray-300 border border-gray-700 rounded-full text-sm">Power BI</span>
+                        <span class="px-3 py-1 bg-gray-800 text-gray-300 border border-gray-700 rounded-full text-sm">SQL</span>
+                        <span class="px-3 py-1 bg-gray-800 text-gray-300 border border-gray-700 rounded-full text-sm">Excel</span>
+                    </div>
+                </article>
+                
+                <!-- Project 2 - EDIT: Add data-url="https://your.link" to make card clickable -->
+                <article class="project-card bg-[#0f1112] rounded-xl p-6 shadow-lg reveal-child transition-all duration-300 border border-transparent hover:border-red-500/30"
+                data-url="https://github.com/nathish9/Eye-Controlled-Mouse">
+                    <div class="flex items-start justify-between mb-2">
+                        <h3 class="text-2xl font-bold text-[#e6e6e6]">Eye Controlled Mouse</h3>
+                        <span class="px-2 py-1 bg-red-600/20 text-red-400 border border-red-500/30 rounded text-xs font-medium">2023</span>
+                    </div>
+                    <div class="w-full h-48 bg-gradient-to-br from-red-900/20 to-red-800/10 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="assets/eye-control.jpg" alt="Customer Segmentation Analysis" class="w-full h-full object-cover">
+                    </div>
+                     <p class="text-sm font-semibold text-red-500 mb-4">Developed a Python-based solution using OpenCV and Mediapipe to enable computer mouse
+                        control through eye movements. The system involved collecting and processing eye-tracking data
+                        for accurate calibration and applying Python libraries for real-time monitoring and automation,
+                        thereby enhancing accessibility for users with mobility impairments.
+                        </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-800 text-gray-300 border border-gray-700 rounded-full text-sm">Python</span>
+                        <span class="px-3 py-1 bg-gray-800 text-gray-300 border border-gray-700 rounded-full text-sm">OpenCv</span>
+                        <span class="px-3 py-1 bg-gray-800 text-gray-300 border border-gray-700 rounded-full text-sm">PyAutoGUI</span>
+                        <span class="px-3 py-1 bg-gray-800 text-gray-300 border border-gray-700 rounded-full text-sm">Mediapipe</span>
+                    </div>
+                </article>
+                
+                <!-- Project 3 - EDIT: Add data-url="https://your.link" to make card clickable -->
+                <article class="project-card bg-[#0f1112] rounded-xl p-6 shadow-lg reveal-child transition-all duration-300 border border-transparent hover:border-red-500/30"
+                data-url="https://github.com/nathish9/Zepto-sql-project">
+                    <div class="flex items-start justify-between mb-2">
+                        <h3 class="text-2xl font-bold text-[#e6e6e6]">E-commerce Data Analysis Using SQL</h3>
+                        <span class="px-2 py-1 bg-red-600/20 text-red-400 border border-red-500/30 rounded text-xs font-medium">2025</span>
+                    </div>
+                    <div class="w-full h-48 bg-gradient-to-br from-red-900/20 to-red-800/10 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                        <img src="assets/project-3.svg" alt="E-commerce Analytics Report" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-sm font-semibold text-red-500 mb-4">Analyzed Zepto e-commerce data using SQL and PostgreSQL to clean, organize, and uncover
+                        business insights. Cleaned and standardized data, handled missing values, and performed
+                        exploratory analysis to identify trends in pricing, stock availability, and discounts</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-800 text-gray-300 border border-gray-700 rounded-full text-sm">PostgreSQL</span>
+                        <span class="px-3 py-1 bg-gray-800 text-gray-300 border border-gray-700 rounded-full text-sm">pgAdmin</span>
+                        <span class="px-3 py-1 bg-gray-800 text-gray-300 border border-gray-700 rounded-full text-sm">SQL</span>
+                    </div>
+                </article>
+                
+                
+            
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-10 px-6 bg-[#070708] reveal">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-8 md:mb-12 reveal-child text-[#e6e6e6]">About Me</h2>
+            
+            <div class="max-w-4xl mx-auto reveal-child">
+                <!-- About Paragraph -->
+                <div class="bg-[#0f1112] rounded-xl p-6 md:p-8 shadow-lg border border-gray-800 mb-8">
+                    <!-- ABOUT: replace existing about paragraph with this -->
+<p class="text-lg text-gray-300 leading-relaxed">
+    Aspiring Data Analyst with hands-on experience in Python, SQL, Power BI, and Excel. Dedicated to turning complex data into clear and actionable insights through dashboards and visualisations that support business decisions. Eager to apply analytical problem-solving in a collaborative, results-driven environment.
+  </p>
+  
+                </div>
+                
+                <!-- Bullet Highlights -->
+                <ul class="space-y-4 mb-8 text-lg text-gray-300">
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-red-500 mt-1 flex-shrink-0" aria-hidden="true"></i>
+                        <span>Strong analytical & problem-solving skills</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-red-500 mt-1 flex-shrink-0" aria-hidden="true"></i>
+                        <span>Experienced in data cleaning, visualization, and dashboard creation</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-red-500 mt-1 flex-shrink-0" aria-hidden="true"></i>
+                        <span>Completed multiple real-time projects (Plum Sales, COVID Dashboard)</span>
+                    </li>
+                </ul>
+                
+                <!-- Tools I Use -->
+                <div class="bg-[#0f1112] rounded-xl p-6 md:p-8 shadow-lg border border-gray-800">
+                    <h3 class="text-xl font-bold text-[#e6e6e6] mb-4">Tools I Use</h3>
+                    <div class="flex flex-wrap items-center gap-4 md:gap-6">
+                        <div class="flex items-center gap-2 text-gray-400 hover:text-red-500 transition-colors">
+                            <i class="fab fa-microsoft text-2xl" aria-hidden="true"></i>
+                            <span class="text-sm font-medium">VS Code</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-gray-400 hover:text-red-500 transition-colors">
+                            <img src="assets/jupyter.svg" alt="Jupyter" class="w-6 h-6" aria-hidden="true">
+                            <span class="text-sm font-medium">Jupyter</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-gray-400 hover:text-red-500 transition-colors">
+                            <img src="assets/git.svg" alt="Git" class="w-6 h-6" aria-hidden="true">
+                            <span class="text-sm font-medium">Git</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-gray-400 hover:text-red-500 transition-colors">
+                            <img src="assets/powerbi.svg" alt="Power BI" class="w-6 h-6" aria-hidden="true">
+                            <span class="text-sm font-medium">Power BI</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-gray-400 hover:text-red-500 transition-colors">
+                            <img src="assets/excel.svg" alt="Excel" class="w-6 h-6" aria-hidden="true">
+                            <span class="text-sm font-medium">Excel</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+<section id="contact" class="py-10 px-6 bg-[#070708] reveal">
+    <div class="max-w-5xl mx-auto">
+
+
+
+        <!-- Contact Card RIGHT & DOWN -->
+        <div class="w-full flex justify-center mt-6 reveal-child">
+            <div class="bg-[#0f1112] max-w-md w-full rounded-xl p-8 shadow-lg border border-gray-800 transition-colors duration-300">
+                <h3 class="text-2xl font-bold text-[#e6e6e6] mb-8 text-center">Connect With Me</h3>
+
+                <div class="space-y-6">
+
+                    <!-- Email -->
+                    <a href="mailto:nathishmohan9@gmail.com" 
+                       class="flex items-center gap-4 text-gray-300 hover:text-red-500 transition-colors group 
+                              focus:outline-none focus:ring-2 focus:ring-red-500 rounded-lg p-3">
+                        <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center shadow-md 
+                                    group-hover:shadow-lg transition-all flex-shrink-0 border border-gray-700">
+                            <i class="fas fa-envelope text-red-500"></i>
+                        </div>
+                        <span class="text-lg font-medium">nathishmohan9@gmail.com</span>
+                    </a>
+
+                    <!-- Phone -->
+                    <div class="flex items-center gap-4 text-gray-300 hover:text-red-500 transition-colors 
+                                group focus:outline-none focus:ring-2 focus:ring-red-500 rounded-lg p-3">
+                        <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center shadow-md 
+                                    group-hover:shadow-lg transition-all flex-shrink-0 border border-gray-700">
+                            <i class="fas fa-phone text-red-500"></i>
+                        </div>
+                        <span class="text-lg font-medium">+91 82202 95199</span>
+                    </div>
+
+                    
+
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/nathish-m" target="_blank" rel="noopener noreferrer"
+                       class="flex items-center gap-4 text-gray-300 hover:text-red-500 transition-colors 
+                              group focus:outline-none focus:ring-2 focus:ring-red-500 rounded-lg p-3">
+                        <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center shadow-md 
+                                    group-hover:shadow-lg transition-all flex-shrink-0 border border-gray-700">
+                            <i class="fab fa-linkedin-in text-red-500"></i>
+                        </div>
+                        <span class="text-lg font-medium">LinkedIn</span>
+                    </a>
+
+                    <!-- GitHub -->
+                    <a href="https://github.com/nathish9" target="_blank" rel="noopener noreferrer"
+                       class="flex items-center gap-4 text-gray-300 hover:text-red-500 transition-colors 
+                              group focus:outline-none focus:ring-2 focus:ring-red-500 rounded-lg p-3">
+                        <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center shadow-md 
+                                    group-hover:shadow-lg transition-all flex-shrink-0 border border-gray-700">
+                            <i class="fab fa-github text-red-500"></i>
+                        </div>
+                        <span class="text-lg font-medium">GitHub</span>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="bg-[#0b0b0b] text-gray-400 py-8 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <!-- EDIT: Update name -->
+            <p>&copy; <span id="current-year"></span> Nathish Mohan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

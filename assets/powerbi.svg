@@ -1,0 +1,12 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Power BI bar chart with 3 bars and dot -->
+  <rect x="25" y="70" width="18" height="35" fill="#f2c811" rx="2"/>
+  <rect x="48" y="50" width="18" height="55" fill="#f2c811" rx="2"/>
+  <rect x="71" y="35" width="18" height="70" fill="#f2c811" rx="2"/>
+  
+  <!-- Dot indicator -->
+  <circle cx="95" cy="25" r="6" fill="#ef4444"/>
+  
+  <!-- Chart background -->
+  <rect x="20" y="20" width="80" height="90" fill="none" stroke="#9ca3af" stroke-width="1" opacity="0.3" rx="4"/>
+</svg>

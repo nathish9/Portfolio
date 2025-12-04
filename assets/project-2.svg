@@ -1,0 +1,29 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#dbeafe"/>
+  
+  <!-- Pie chart segments -->
+  <circle cx="200" cy="150" r="80" fill="#3b82f6"/>
+  <path d="M 200 150 L 200 70 A 80 80 0 0 1 270 150 Z" fill="#60a5fa"/>
+  <path d="M 200 150 L 270 150 A 80 80 0 0 1 240 220 Z" fill="#93c5fd"/>
+  <path d="M 200 150 L 240 220 A 80 80 0 0 1 160 220 Z" fill="#bfdbfe"/>
+  <path d="M 200 150 L 160 220 A 80 80 0 0 1 130 150 Z" fill="#dbeafe"/>
+  <path d="M 200 150 L 130 150 A 80 80 0 0 1 200 70 Z" fill="#eff6ff"/>
+  
+  <!-- Center circle -->
+  <circle cx="200" cy="150" r="40" fill="#ffffff"/>
+  
+  <!-- Legend -->
+  <rect x="300" y="80" width="15" height="15" fill="#3b82f6" rx="2"/>
+  <text x="325" y="92" font-family="Arial, sans-serif" font-size="12" fill="#1e293b">Segment 1</text>
+  
+  <rect x="300" y="110" width="15" height="15" fill="#60a5fa" rx="2"/>
+  <text x="325" y="122" font-family="Arial, sans-serif" font-size="12" fill="#1e293b">Segment 2</text>
+  
+  <rect x="300" y="140" width="15" height="15" fill="#93c5fd" rx="2"/>
+  <text x="325" y="152" font-family="Arial, sans-serif" font-size="12" fill="#1e293b">Segment 3</text>
+  
+  <!-- Title -->
+  <text x="200" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1e293b" text-anchor="middle">Segmentation</text>
+</svg>
+

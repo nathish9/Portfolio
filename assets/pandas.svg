@@ -1,0 +1,23 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simple panda face in rounded square -->
+  <rect x="10" y="10" width="100" height="100" rx="12" fill="#150458"/>
+  <rect x="15" y="15" width="90" height="90" rx="8" fill="#ffffff"/>
+  
+  <!-- Panda ears -->
+  <circle cx="35" cy="30" r="10" fill="#150458"/>
+  <circle cx="85" cy="30" r="10" fill="#150458"/>
+  
+  <!-- Panda face -->
+  <ellipse cx="60" cy="55" rx="28" ry="32" fill="#ffffff"/>
+  
+  <!-- Eyes -->
+  <circle cx="50" cy="50" r="5" fill="#150458"/>
+  <circle cx="70" cy="50" r="5" fill="#150458"/>
+  
+  <!-- Nose -->
+  <ellipse cx="60" cy="60" rx="3" ry="2.5" fill="#150458"/>
+  
+  <!-- Mouth -->
+  <path d="M 60 62 Q 55 68 50 66" stroke="#150458" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 60 62 Q 65 68 70 66" stroke="#150458" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

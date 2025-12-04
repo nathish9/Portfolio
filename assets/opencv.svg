@@ -1,0 +1,16 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simplified camera + ring icon -->
+  <rect x="20" y="30" width="80" height="55" rx="4" fill="#5c3ee8" stroke="#ffffff" stroke-width="2"/>
+  
+  <!-- Viewfinder corner -->
+  <rect x="20" y="30" width="18" height="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+  
+  <!-- Camera lens (ring + circle) -->
+  <circle cx="60" cy="57" r="20" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.4"/>
+  <circle cx="60" cy="57" r="14" fill="#ffffff" opacity="0.2"/>
+  <circle cx="60" cy="57" r="8" fill="#5c3ee8"/>
+  <circle cx="60" cy="57" r="4" fill="#ffffff"/>
+  
+  <!-- Flash dot -->
+  <circle cx="85" cy="40" r="3" fill="#ffffff"/>
+</svg>

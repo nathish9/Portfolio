@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- MySQL logo simplified - dolphin/cylinder -->
+  <rect width="64" height="64" rx="8" fill="#4479A1"/>
+  <!-- Stacked cylinders representing database -->
+  <ellipse cx="32" cy="20" rx="12" ry="4" fill="#fff" opacity="0.9"/>
+  <ellipse cx="32" cy="32" rx="12" ry="4" fill="#fff" opacity="0.9"/>
+  <ellipse cx="32" cy="44" rx="12" ry="4" fill="#fff" opacity="0.9"/>
+  <rect x="20" y="18" width="24" height="6" fill="#fff" opacity="0.7"/>
+  <rect x="20" y="30" width="24" height="6" fill="#fff" opacity="0.7"/>
+  <rect x="20" y="42" width="24" height="6" fill="#fff" opacity="0.7"/>
+</svg>
+

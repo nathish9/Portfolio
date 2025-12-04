@@ -1,0 +1,17 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle with gradient -->
+  <defs>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b91c1c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="200" fill="url(#avatarGrad)"/>
+  
+  <!-- Minimal person icon (white) -->
+  <!-- Head -->
+  <circle cx="200" cy="140" r="50" fill="#ffffff" opacity="0.95"/>
+  
+  <!-- Body (simplified torso) -->
+  <path d="M 200 190 Q 130 190 130 280 L 130 320 Q 130 360 170 360 L 230 360 Q 270 360 270 320 L 270 280 Q 270 190 200 190 Z" fill="#ffffff" opacity="0.95"/>
+</svg>
